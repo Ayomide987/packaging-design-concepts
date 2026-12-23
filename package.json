@@ -1,0 +1,1 @@
+{"description":"Concept packaging design systems for three fictional Nigerian product lines (portfolio lab).","name":"packaging-design-concepts","private":true,"scripts":{"start":"node server.js","test":"node test/run-tests.js"},"version":"1.0.0"}
